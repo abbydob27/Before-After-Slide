@@ -3,24 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <title>Before After Slider</title>
-  <script src="https://github.com/abbydob27/Before-After-Slide.git"></script>
+
+  <!-- REQUIRED LIBRARY -->
+  <script src="https://unpkg.com/img-comparison-slider@8/dist/index.js"></script>
+
   <style>
     body {
       margin: 0;
-      padding: 0;
       background: transparent;
     }
+
+    img-comparison-slider {
+      width: 100%;
+      max-width: 100%;
+    }
+
     img {
       width: 100%;
       height: auto;
+      display: block;
     }
   </style>
 </head>
 <body>
 
 <img-comparison-slider>
-  <img slot="first" src="cow before edits jpg/IMG_7878.jpg" />
-  <img slot="second" src="Dolly/cows/cow edits after/FINAL/velvet.jpg" />
+  <img slot="first" src="cow before edits jpg/IMG_7878.jpg" alt="Before" />
+  <img slot="second" src="Dolly/cows/cow edits after/FINAL/velvet.jpg" alt="After" />
 </img-comparison-slider>
 
 </body>
